@@ -1,0 +1,64 @@
+{
+  "stocks": [
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "market": "auto"
+    },
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "market": "auto"
+    },
+    {
+      "code": "00700",
+      "name": "腾讯控股",
+      "market": "auto"
+    },
+    {
+      "code": "09988",
+      "name": "阿里巴巴-W",
+      "market": "auto"
+    },
+    {
+      "code": "09976",
+      "name": "江波龙",
+      "market": "auto"
+    },
+    {
+      "code": "01772",
+      "name": "赣锋锂业",
+      "market": "auto"
+    },
+    {
+      "code": "00666",
+      "name": "瑞浦兰钧",
+      "market": "auto"
+    },
+    {
+      "code": "06185",
+      "name": "康希诺生物",
+      "market": "auto"
+    },
+    {
+      "code": "03931",
+      "name": "中创新航",
+      "market": "auto"
+    },
+    {
+      "code": "01024",
+      "name": "快手",
+      "market": "auto"
+    },
+    {
+      "code": "00968",
+      "name": "信义光能",
+      "market": "auto"
+    },
+    {
+      "code": "06099",
+      "name": "招商证券",
+      "market": "auto"
+    }
+  ]
+}
